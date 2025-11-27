@@ -1,0 +1,11 @@
+version: '3'
+services:
+  app-angular:
+    build: .
+    ports:
+      - "80:80"
+    networks:
+      - red_app
+
+networks:
+  red_app:
